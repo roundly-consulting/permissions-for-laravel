@@ -1,0 +1,624 @@
+{
+    "permissions": {
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": true
+            },
+            {
+                "name": "name",
+                "type": "varchar",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "description",
+                "type": "text",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "created_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "updated_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            }
+        ],
+        "indexes": [
+            {
+                "name": "permissions_name_unique",
+                "columns": [
+                    "name"
+                ],
+                "unique": true,
+                "primary": false
+            },
+            {
+                "name": "primary",
+                "columns": [
+                    "id"
+                ],
+                "unique": true,
+                "primary": true
+            }
+        ],
+        "foreign_keys": []
+    },
+    "roles": {
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": true
+            },
+            {
+                "name": "name",
+                "type": "varchar",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "description",
+                "type": "text",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "created_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "updated_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "owner_type",
+                "type": "varchar",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "owner_id",
+                "type": "integer",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "owner_key",
+                "type": "varchar",
+                "nullable": false,
+                "default": "''",
+                "auto_increment": false
+            }
+        ],
+        "indexes": [
+            {
+                "name": "primary",
+                "columns": [
+                    "id"
+                ],
+                "unique": true,
+                "primary": true
+            },
+            {
+                "name": "roles_name_index",
+                "columns": [
+                    "name"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "roles_owner_key_name_unique",
+                "columns": [
+                    "owner_key",
+                    "name"
+                ],
+                "unique": true,
+                "primary": false
+            },
+            {
+                "name": "roles_owner_type_owner_id_index",
+                "columns": [
+                    "owner_type",
+                    "owner_id"
+                ],
+                "unique": false,
+                "primary": false
+            }
+        ],
+        "foreign_keys": []
+    },
+    "permission_role": {
+        "columns": [
+            {
+                "name": "permission_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "role_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            }
+        ],
+        "indexes": [
+            {
+                "name": "sqlite_autoindex_permission_role_1",
+                "columns": [
+                    "permission_id",
+                    "role_id"
+                ],
+                "unique": true,
+                "primary": true
+            }
+        ],
+        "foreign_keys": [
+            {
+                "columns": [
+                    "role_id"
+                ],
+                "foreign_table": "roles",
+                "foreign_columns": [
+                    "id"
+                ],
+                "on_update": "no action",
+                "on_delete": "cascade"
+            },
+            {
+                "columns": [
+                    "permission_id"
+                ],
+                "foreign_table": "permissions",
+                "foreign_columns": [
+                    "id"
+                ],
+                "on_update": "no action",
+                "on_delete": "cascade"
+            }
+        ]
+    },
+    "model_roles": {
+        "columns": [
+            {
+                "name": "role_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "model_type",
+                "type": "varchar",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "model_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            }
+        ],
+        "indexes": [
+            {
+                "name": "model_roles_model_id_model_type_index",
+                "columns": [
+                    "model_id",
+                    "model_type"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "sqlite_autoindex_model_roles_1",
+                "columns": [
+                    "role_id",
+                    "model_id",
+                    "model_type"
+                ],
+                "unique": true,
+                "primary": true
+            }
+        ],
+        "foreign_keys": [
+            {
+                "columns": [
+                    "role_id"
+                ],
+                "foreign_table": "roles",
+                "foreign_columns": [
+                    "id"
+                ],
+                "on_update": "no action",
+                "on_delete": "cascade"
+            }
+        ]
+    },
+    "model_permissions": {
+        "columns": [
+            {
+                "name": "permission_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "model_type",
+                "type": "varchar",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "model_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            }
+        ],
+        "indexes": [
+            {
+                "name": "model_permissions_model_id_model_type_index",
+                "columns": [
+                    "model_id",
+                    "model_type"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "sqlite_autoindex_model_permissions_1",
+                "columns": [
+                    "permission_id",
+                    "model_id",
+                    "model_type"
+                ],
+                "unique": true,
+                "primary": true
+            }
+        ],
+        "foreign_keys": [
+            {
+                "columns": [
+                    "permission_id"
+                ],
+                "foreign_table": "permissions",
+                "foreign_columns": [
+                    "id"
+                ],
+                "on_update": "no action",
+                "on_delete": "cascade"
+            }
+        ]
+    },
+    "role_assignments": {
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": true
+            },
+            {
+                "name": "role_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "model_type",
+                "type": "varchar",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "model_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "scope_type",
+                "type": "varchar",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "scope_id",
+                "type": "integer",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "valid_from",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "valid_until",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "fingerprint",
+                "type": "varchar",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "created_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "updated_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            }
+        ],
+        "indexes": [
+            {
+                "name": "primary",
+                "columns": [
+                    "id"
+                ],
+                "unique": true,
+                "primary": true
+            },
+            {
+                "name": "role_assignments_fingerprint_unique",
+                "columns": [
+                    "fingerprint"
+                ],
+                "unique": true,
+                "primary": false
+            },
+            {
+                "name": "role_assignments_holder_scope_index",
+                "columns": [
+                    "model_id",
+                    "model_type",
+                    "scope_type",
+                    "scope_id"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "role_assignments_role_id_index",
+                "columns": [
+                    "role_id"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "role_assignments_scope_index",
+                "columns": [
+                    "scope_type",
+                    "scope_id"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "role_assignments_valid_until_index",
+                "columns": [
+                    "valid_until"
+                ],
+                "unique": false,
+                "primary": false
+            }
+        ],
+        "foreign_keys": [
+            {
+                "columns": [
+                    "role_id"
+                ],
+                "foreign_table": "roles",
+                "foreign_columns": [
+                    "id"
+                ],
+                "on_update": "no action",
+                "on_delete": "cascade"
+            }
+        ]
+    },
+    "permission_assignments": {
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": true
+            },
+            {
+                "name": "permission_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "model_type",
+                "type": "varchar",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "model_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "scope_type",
+                "type": "varchar",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "scope_id",
+                "type": "integer",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "valid_from",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "valid_until",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "fingerprint",
+                "type": "varchar",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "created_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "updated_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            }
+        ],
+        "indexes": [
+            {
+                "name": "permission_assignments_fingerprint_unique",
+                "columns": [
+                    "fingerprint"
+                ],
+                "unique": true,
+                "primary": false
+            },
+            {
+                "name": "permission_assignments_holder_scope_index",
+                "columns": [
+                    "model_id",
+                    "model_type",
+                    "scope_type",
+                    "scope_id"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "permission_assignments_permission_id_index",
+                "columns": [
+                    "permission_id"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "permission_assignments_scope_index",
+                "columns": [
+                    "scope_type",
+                    "scope_id"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "permission_assignments_valid_until_index",
+                "columns": [
+                    "valid_until"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "primary",
+                "columns": [
+                    "id"
+                ],
+                "unique": true,
+                "primary": true
+            }
+        ],
+        "foreign_keys": [
+            {
+                "columns": [
+                    "permission_id"
+                ],
+                "foreign_table": "permissions",
+                "foreign_columns": [
+                    "id"
+                ],
+                "on_update": "no action",
+                "on_delete": "cascade"
+            }
+        ]
+    }
+}

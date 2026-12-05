@@ -1,0 +1,80 @@
+[
+    {
+        "holder": 1,
+        "grant": 3,
+        "scope": null,
+        "from": null,
+        "until": null,
+        "holder_type": "user",
+        "fingerprint": "9f1ce464096daa66ccac371d650c4a203e7ed296ea8c80eeba7ea6d0da786fa5"
+    },
+    {
+        "holder": 1,
+        "grant": 3,
+        "scope": [
+            "project",
+            "7"
+        ],
+        "from": null,
+        "until": null,
+        "holder_type": "user",
+        "fingerprint": "075e9c2a24c210bcac7fb99eeec76d51255f35d08300cbd645b0c65779c10da1"
+    },
+    {
+        "holder": 1,
+        "grant": 3,
+        "scope": [
+            "project",
+            "7"
+        ],
+        "from": "2026-01-01 00:00:00",
+        "until": null,
+        "holder_type": "user",
+        "fingerprint": "1f09ca80106eb746a7d8c5c432d87766daad2ea59529cdb968e18225a41c8693"
+    },
+    {
+        "holder": 1,
+        "grant": 3,
+        "scope": null,
+        "from": null,
+        "until": "2026-12-31 23:59:59",
+        "holder_type": "user",
+        "fingerprint": "287477fe3e896f610b87b496716bbf365a93f5592ae92cb18994911024245e27"
+    },
+    {
+        "holder": 42,
+        "grant": 12,
+        "scope": [
+            "team",
+            "5"
+        ],
+        "from": "2026-03-01 08:30:00",
+        "until": "2026-03-02 08:30:00",
+        "holder_type": "user",
+        "fingerprint": "5cfb454515ba5b7d9217f35984fcbd4f0677bccf03c3ac4dad3f46282b16cc5a"
+    },
+    {
+        "holder": "42",
+        "grant": "12",
+        "scope": [
+            "team",
+            "5"
+        ],
+        "from": "2026-03-01 08:30:00",
+        "until": "2026-03-02 08:30:00",
+        "holder_type": "user",
+        "fingerprint": "5cfb454515ba5b7d9217f35984fcbd4f0677bccf03c3ac4dad3f46282b16cc5a"
+    },
+    {
+        "holder": 9007199254740993,
+        "grant": 1,
+        "scope": [
+            "tenant",
+            "9007199254740993"
+        ],
+        "from": null,
+        "until": null,
+        "holder_type": "user",
+        "fingerprint": "920d67d9187e6c760c459065235e4fa2c39fd1050a78734e6ddc452addcd062a"
+    }
+]

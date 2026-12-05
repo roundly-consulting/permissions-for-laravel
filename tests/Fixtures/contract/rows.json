@@ -1,0 +1,108 @@
+{
+    "roles": [
+        {
+            "name": "admin",
+            "owner_type": null,
+            "owner_id": null,
+            "owner_key": ""
+        },
+        {
+            "name": "editor",
+            "owner_type": null,
+            "owner_id": null,
+            "owner_key": ""
+        },
+        {
+            "name": "viewer",
+            "owner_type": null,
+            "owner_id": null,
+            "owner_key": ""
+        },
+        {
+            "name": "reviewer",
+            "owner_type": "tenant",
+            "owner_id": 1,
+            "owner_key": "tenant:1"
+        },
+        {
+            "name": "reviewer",
+            "owner_type": "tenant",
+            "owner_id": 2,
+            "owner_key": "tenant:2"
+        }
+    ],
+    "role_assignments": [
+        {
+            "grant": "editor",
+            "model_type": "user",
+            "holder": "ada",
+            "scope_type": "project",
+            "scope_id": 1,
+            "valid_from": null,
+            "valid_until": "2026-03-11 00:00:00",
+            "fingerprint": "0291094cc1ba242fff98eb28eb73a1f276dac0c4e565303b165a01a372b840c1"
+        },
+        {
+            "grant": "reviewer",
+            "model_type": "user",
+            "holder": "bob",
+            "scope_type": "project",
+            "scope_id": 1,
+            "valid_from": null,
+            "valid_until": null,
+            "fingerprint": "b8e709ed33586abcf9a6c0bfef280240f1396d0907cbd65c017c213542ded060"
+        },
+        {
+            "grant": "admin",
+            "model_type": "user",
+            "holder": "ada",
+            "scope_type": "team",
+            "scope_id": 1,
+            "valid_from": "2026-03-12 00:00:00",
+            "valid_until": null,
+            "fingerprint": "be00adf86f7e8d4ed026c6421c21d74cc4df81ba005277dc56ac1ca24d568d78"
+        },
+        {
+            "grant": "reviewer",
+            "model_type": "user",
+            "holder": "bob",
+            "scope_type": "tenant",
+            "scope_id": 2,
+            "valid_from": null,
+            "valid_until": null,
+            "fingerprint": "e8d91ecaa9b3ab29b17414bcf1014de2fa4dd1be270ba63773896bbbef4f9e1e"
+        },
+        {
+            "grant": "editor",
+            "model_type": "user",
+            "holder": "bob",
+            "scope_type": null,
+            "scope_id": null,
+            "valid_from": null,
+            "valid_until": "2026-03-10 13:00:00",
+            "fingerprint": "f365966de154c73d78abb595f15364365198e3f363160b2e6fa6ff9df3712b40"
+        }
+    ],
+    "permission_assignments": [
+        {
+            "grant": "billing.manage",
+            "model_type": "user",
+            "holder": "ada",
+            "scope_type": null,
+            "scope_id": null,
+            "valid_from": "2026-03-01 00:00:00",
+            "valid_until": "2026-03-15 00:00:00",
+            "fingerprint": "18a0a8e240454baa6829dfa823fe275a11990ebdec5eadaac1db74ba7a79dee2"
+        },
+        {
+            "grant": "billing.manage",
+            "model_type": "user",
+            "holder": "bob",
+            "scope_type": "project",
+            "scope_id": 2,
+            "valid_from": null,
+            "valid_until": null,
+            "fingerprint": "962666dba02d99f216546a2ebdd604477f274cd99232c184bb8f8a48b30bff6e"
+        }
+    ]
+}

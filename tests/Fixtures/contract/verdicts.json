@@ -1,0 +1,3208 @@
+{
+    "checks": [
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "unscoped",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "project_one",
+            "roles": [
+                "editor",
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.edit",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "project_two",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "team",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "tenant_one",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "tenant_two",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "project_two_or_team",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "unscoped",
+            "roles": [
+                "editor"
+            ],
+            "permissions": [
+                "posts.edit",
+                "posts.view"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "project_one",
+            "roles": [
+                "editor",
+                "reviewer"
+            ],
+            "permissions": [
+                "posts.delete",
+                "posts.edit",
+                "posts.view"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": true,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "project_two",
+            "roles": [
+                "editor"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.edit",
+                "posts.view"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "team",
+            "roles": [
+                "editor"
+            ],
+            "permissions": [
+                "posts.edit",
+                "posts.view"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "tenant_one",
+            "roles": [
+                "editor"
+            ],
+            "permissions": [
+                "posts.edit",
+                "posts.view"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "tenant_two",
+            "roles": [
+                "editor",
+                "reviewer"
+            ],
+            "permissions": [
+                "posts.edit",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "project_two_or_team",
+            "roles": [
+                "editor"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.edit",
+                "posts.view"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "project_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "unscoped",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "project_one",
+            "roles": [
+                "editor",
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.edit",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "project_two",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "team",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "tenant_one",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "tenant_two",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "project_two_or_team",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "project_one",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "posts.delete"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": true,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "tenant_two",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "project_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "unscoped",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "project_one",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "project_two",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "team",
+            "roles": [
+                "admin",
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.delete",
+                "posts.edit",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": true,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "tenant_one",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "tenant_two",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "project_two_or_team",
+            "roles": [
+                "admin",
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.delete",
+                "posts.edit",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": true,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "project_one",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "posts.delete"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": true,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "tenant_two",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "project_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "unscoped",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "project_one",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "project_two",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "team",
+            "roles": [
+                "admin",
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.delete",
+                "posts.edit",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": true,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "tenant_one",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "tenant_two",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "project_two_or_team",
+            "roles": [
+                "admin",
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.delete",
+                "posts.edit",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": true,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "project_one",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "posts.delete"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": true,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "tenant_two",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "project_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": true,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "unscoped",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "project_one",
+            "roles": [
+                "editor"
+            ],
+            "permissions": [
+                "posts.edit",
+                "posts.view"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "ada",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "unscoped",
+            "roles": [
+                "editor"
+            ],
+            "permissions": [
+                "posts.edit",
+                "posts.view"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "project_one",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "posts.delete"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": true,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "tenant_two",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "bob",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "project_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 12:00:00",
+            "user": "cy",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "unscoped",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "project_one",
+            "roles": [
+                "editor"
+            ],
+            "permissions": [
+                "posts.edit",
+                "posts.view"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "ada",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "project_one",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "posts.delete"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": true,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "tenant_two",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "bob",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "project_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-10 14:00:00",
+            "user": "cy",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "unscoped",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "project_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "team",
+            "roles": [
+                "admin"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.delete",
+                "posts.edit",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": true,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "ada",
+            "scope": "project_two_or_team",
+            "roles": [
+                "admin"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.delete",
+                "posts.edit",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": true,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "project_one",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "posts.delete"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": true,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "tenant_two",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "bob",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "project_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-12 00:00:00",
+            "user": "cy",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "unscoped",
+            "roles": [
+                "viewer"
+            ],
+            "permissions": [
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "project_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "team",
+            "roles": [
+                "admin"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.delete",
+                "posts.edit",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": true,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "ada",
+            "scope": "project_two_or_team",
+            "roles": [
+                "admin"
+            ],
+            "permissions": [
+                "billing.manage",
+                "posts.delete",
+                "posts.edit",
+                "posts.view",
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": true,
+                "posts.edit": true,
+                "posts.delete": true,
+                "reports.export": true,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "project_one",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "posts.delete"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": true,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "tenant_two",
+            "roles": [
+                "reviewer"
+            ],
+            "permissions": [
+                "reports.export"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": true,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "bob",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [
+                "billing.manage"
+            ],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": true,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "unscoped",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "project_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "project_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "tenant_one",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "tenant_two",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        },
+        {
+            "global_applies_in_scope": false,
+            "at": "2026-03-20 00:00:00",
+            "user": "cy",
+            "scope": "project_two_or_team",
+            "roles": [],
+            "permissions": [],
+            "gate": {
+                "posts.view": false,
+                "posts.edit": false,
+                "posts.delete": false,
+                "reports.export": false,
+                "billing.manage": false,
+                "unknown.ability": false
+            }
+        }
+    ],
+    "traits": {
+        "ada": {
+            "has_role_viewer": true,
+            "has_role_editor": false,
+            "has_role_reviewer": false,
+            "has_permission_billing": true,
+            "has_permission_edit": false,
+            "role_names": [
+                "viewer"
+            ],
+            "direct_permissions": [
+                "reports.export"
+            ],
+            "all_permissions": [
+                "posts.view",
+                "reports.export"
+            ],
+            "role_in_project_one": false,
+            "editor_in_project_one": true,
+            "viewer_query": true
+        },
+        "bob": {
+            "has_role_viewer": false,
+            "has_role_editor": true,
+            "has_role_reviewer": false,
+            "has_permission_billing": false,
+            "has_permission_edit": true,
+            "role_names": [],
+            "direct_permissions": [],
+            "all_permissions": [],
+            "role_in_project_one": true,
+            "editor_in_project_one": true,
+            "viewer_query": false
+        },
+        "cy": {
+            "has_role_viewer": false,
+            "has_role_editor": false,
+            "has_role_reviewer": false,
+            "has_permission_billing": false,
+            "has_permission_edit": false,
+            "role_names": [],
+            "direct_permissions": [],
+            "all_permissions": [],
+            "role_in_project_one": false,
+            "editor_in_project_one": false,
+            "viewer_query": false
+        }
+    },
+    "assignments": {
+        "ada": [
+            {
+                "kind": "permission",
+                "name": "billing.manage",
+                "scope": null,
+                "valid_from": "2026-03-01 00:00:00",
+                "valid_until": "2026-03-15 00:00:00",
+                "is_active": true
+            },
+            {
+                "kind": "permission",
+                "name": "reports.export",
+                "scope": null,
+                "valid_from": null,
+                "valid_until": null,
+                "is_active": true
+            },
+            {
+                "kind": "role",
+                "name": "admin",
+                "scope": {
+                    "type": "team",
+                    "id": 1
+                },
+                "valid_from": "2026-03-12 00:00:00",
+                "valid_until": null,
+                "is_active": false
+            },
+            {
+                "kind": "role",
+                "name": "editor",
+                "scope": {
+                    "type": "project",
+                    "id": 1
+                },
+                "valid_from": null,
+                "valid_until": "2026-03-11 00:00:00",
+                "is_active": true
+            },
+            {
+                "kind": "role",
+                "name": "viewer",
+                "scope": null,
+                "valid_from": null,
+                "valid_until": null,
+                "is_active": true
+            }
+        ],
+        "bob": [
+            {
+                "kind": "permission",
+                "name": "billing.manage",
+                "scope": {
+                    "type": "project",
+                    "id": 2
+                },
+                "valid_from": null,
+                "valid_until": null,
+                "is_active": true
+            },
+            {
+                "kind": "role",
+                "name": "editor",
+                "scope": null,
+                "valid_from": null,
+                "valid_until": "2026-03-10 13:00:00",
+                "is_active": true
+            },
+            {
+                "kind": "role",
+                "name": "reviewer",
+                "scope": {
+                    "type": "project",
+                    "id": 1
+                },
+                "valid_from": null,
+                "valid_until": null,
+                "is_active": true
+            },
+            {
+                "kind": "role",
+                "name": "reviewer",
+                "scope": {
+                    "type": "tenant",
+                    "id": 2
+                },
+                "valid_from": null,
+                "valid_until": null,
+                "is_active": true
+            }
+        ],
+        "cy": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "role_does_not_exist": "There is no role named \"ghost\".",
+    "permission_does_not_exist": "There is no permission named \"posts.ghost\".",
+    "invalid_type_role": "Roles must be strings, backed enums, or Role models.",
+    "invalid_type_permission": "Permissions must be strings, backed enums, or Permission models.",
+    "unsaved_model_role": "Cannot grant an unsaved role model; persist it before granting.",
+    "unsaved_model_permission": "Cannot grant an unsaved permission model; persist it before granting.",
+    "assignments_disabled": "Scoped and time-boxed assignments are off; publish and run the permissions migrations, then set permissions.assignments.enabled.",
+    "invalid_window": "An assignment window must end after it starts; 2026-03-10T12:00:00+00:00 is not before 2026-03-10T11:00:00+00:00.",
+    "window_already_ended": "An assignment window that ended at 2026-03-09T00:00:00+00:00 is already over; it would grant nothing.",
+    "one_scope_to_write_0": "A scoped write needs exactly one scope, 0 given; only checks accept several.",
+    "one_scope_to_write_2": "A scoped write needs exactly one scope, 2 given; only checks accept several.",
+    "empty_scope": "A scope list must not be empty; pass null for an unscoped call.",
+    "role_outside_owner": "The role \"reviewer\" belongs to another owner and cannot be assigned in this scope.",
+    "missing_scope_parameter": "The route parameter \"project\" is missing or is not a bound model, so the permission scope is unknown.",
+    "invalid_stored_date": "The assignment column \"valid_until\" holds a value that is not a date."
+}
