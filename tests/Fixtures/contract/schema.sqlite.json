@@ -185,9 +185,9 @@
         "foreign_keys": [
             {
                 "columns": [
-                    "role_id"
+                    "permission_id"
                 ],
-                "foreign_table": "roles",
+                "foreign_table": "permissions",
                 "foreign_columns": [
                     "id"
                 ],
@@ -196,9 +196,9 @@
             },
             {
                 "columns": [
-                    "permission_id"
+                    "role_id"
                 ],
-                "foreign_table": "permissions",
+                "foreign_table": "roles",
                 "foreign_columns": [
                     "id"
                 ],

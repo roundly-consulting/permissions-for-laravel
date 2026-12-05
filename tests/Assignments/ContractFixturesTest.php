@@ -101,6 +101,7 @@ it('matches the schema contract fixture', function (): void {
             'on_update' => strtolower((string) $key['on_update']),
             'on_delete' => strtolower((string) $key['on_delete']),
         ], Schema::getForeignKeys($table));
+        usort($foreignKeys, static fn (array $a, array $b): int => strcmp(implode(',', $a['columns']), implode(',', $b['columns'])));
 
         $tables[$table] = [
             'columns' => array_map(static fn (array $column): array => [
