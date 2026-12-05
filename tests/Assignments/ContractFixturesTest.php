@@ -63,11 +63,12 @@ function permissionsContractSorted(iterable $names): array
 }
 
 beforeEach(function (): void {
+    $this->morphMap = Relation::morphMap();
+
     if (Schema::getConnection()->getDriverName() !== 'sqlite') {
         $this->markTestSkipped('The contract fixtures come from SQLite with bigint keys.');
     }
 
-    $this->morphMap = Relation::morphMap();
     Relation::morphMap([
         'user' => User::class,
         'project' => Project::class,
