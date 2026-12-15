@@ -40,6 +40,8 @@ final readonly class GrantPermissions
 
         $holder->getConnection()->transaction(static function () use ($holder, $relation, $ids, $mode, $clearsAssignments): void {
             if ($mode->detaches()) {
+                // The holder's row lock serializes two authoritative syncs.
+                AssignmentRows::lockHolder($holder);
                 $relation->sync($ids);
             } else {
                 $relation->syncWithoutDetaching($ids);

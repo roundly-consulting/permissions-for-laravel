@@ -4,6 +4,13 @@ All notable changes to `permissions-for-laravel` are documented in this file. Th
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- Authoritative `syncRoles()` / `syncPermissions()` lock the holder's row first, so two concurrent
+  syncs no longer both keep their own set (the union neither asked for).
+
 ## 2.1.0 - 2026-11-09
 
 ### Added

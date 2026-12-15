@@ -14,7 +14,8 @@ use RoundlyConsulting\Testing\Database\DriverMatrix;
  * The 2.0 contract, byte for byte: with `permissions.assignments.enabled` off (the default),
  * every statement the package sends is the one 2.0.0 sent. The snapshot was recorded on the
  * untouched 2.0.0 source, per driver, and the 2.1 migrations are applied here — so this also
- * proves the new columns and the swapped `roles` unique index change no 2.0 statement.
+ * proves the new columns and the swapped `roles` unique index change no 2.0 statement. The one
+ * deliberate addition since: the holder row lock an authoritative sync takes (a race fix).
  *
  * Bindings keep their values except timestamps (they move with the clock).
  */

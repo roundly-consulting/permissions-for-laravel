@@ -7,6 +7,9 @@ use RoundlyConsulting\Permissions\Facades\Permissions;
 use RoundlyConsulting\Permissions\Models\Permission;
 use RoundlyConsulting\Permissions\Models\Role;
 use RoundlyConsulting\Permissions\Tests\Fixtures\User;
+use RoundlyConsulting\Testing\Database\DriverMatrix;
+use RoundlyConsulting\Testing\Fixtures\LockRecorder;
+use RoundlyConsulting\Testing\Fixtures\LockRecordingGrammar;
 
 /**
  * The toolkit's `LockedUpdate` was rejected for this package (it locks and mutates a
@@ -135,3 +138,23 @@ it('invalidates the catalog after every grant mutation', function (): void {
         expect(app('cache')->get('permissions.cache'))->toBeNull();
     }
 });
+
+it('locks the holder before an authoritative sync writes', function (): void {
+    $user = User::query()->create(['name' => 'Ada']);
+    $role = Role::findOrCreate('editor');
+
+    $connection = DB::connection();
+    $connection->setQueryGrammar(new LockRecordingGrammar($connection));
+    LockRecorder::flush();
+    LockRecorder::listenForMarkers();
+
+    // Two concurrent syncs on a holder with no rows would both delete nothing and both insert,
+    // keeping the union: the holder's row lock serializes them.
+    $user->syncRoles(['editor']);
+    $role->syncPermissions(['posts.edit']);
+
+    $locks = collect(LockRecorder::recorded());
+
+    expect($locks->filter(fn (array $lock): bool => str_contains($lock['sql'], '"users"')))->toHaveCount(1)
+        ->and($locks->filter(fn (array $lock): bool => str_contains($lock['sql'], '"roles"') && str_contains($lock['sql'], '"id" = ?')))->not->toBeEmpty();
+})->skip(fn (): bool => DriverMatrix::driver() !== 'sqlite', 'recording grammar is sqlite-only');

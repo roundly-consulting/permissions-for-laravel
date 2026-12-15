@@ -107,6 +107,12 @@
         ]
     },
     {
+        "sql": "select \"id\" from \"roles\" where \"roles\".\"id\" = ? for update",
+        "bindings": [
+            2
+        ]
+    },
+    {
         "sql": "select * from \"permission_role\" where \"permission_role\".\"role_id\" = ?",
         "bindings": [
             2
@@ -261,6 +267,12 @@
         ]
     },
     {
+        "sql": "select \"id\" from \"users\" where \"users\".\"id\" = ? for update",
+        "bindings": [
+            1
+        ]
+    },
+    {
         "sql": "select * from \"model_roles\" where \"model_roles\".\"model_id\" = ? and \"model_type\" = ?",
         "bindings": [
             1,
@@ -279,6 +291,12 @@
         "sql": "select * from \"permissions\" where \"name\" in (?)",
         "bindings": [
             "auth.users.view"
+        ]
+    },
+    {
+        "sql": "select \"id\" from \"users\" where \"users\".\"id\" = ? for update",
+        "bindings": [
+            1
         ]
     },
     {

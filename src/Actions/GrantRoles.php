@@ -34,6 +34,9 @@ final readonly class GrantRoles
             // Wrap detach+attach so a concurrent gate check never observes the empty
             // mid-sync role set.
             $holder->getConnection()->transaction(static function () use ($holder, $relation, $ids): void {
+                // Two concurrent syncs would each delete nothing and insert their own set,
+                // keeping the union: the holder's row lock serializes them.
+                AssignmentRows::lockHolder($holder);
                 $relation->sync($ids);
 
                 // With assignments on, "the complete set" also covers the unscoped assignment
