@@ -6,6 +6,8 @@ All notable changes to `permissions-for-laravel` are documented in this file. Th
 
 ## Unreleased
 
+## 2.1.1 - 2026-12-16
+
 ### Fixed
 
 - Authoritative `syncRoles()` / `syncPermissions()` lock the holder's row first, so two concurrent
